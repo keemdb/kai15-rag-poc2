@@ -1,0 +1,11 @@
+streamlit
+langgraph
+sentence-transformers
+anthropic
+chromadb
+pymupdf
+kiwipiepy
+rank-bm25
+pydantic
+python-dotenv
+pytest
